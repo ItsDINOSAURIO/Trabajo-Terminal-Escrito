@@ -1,11 +1,14 @@
 # Trabajo Terminal Escrito
 
-Fuentes de la tesis y anexos digitales del proyecto.
+Fuentes de la tesis y apéndice digital del proyecto.
 
-- `main.tex`: documento de la tesis. La sección impresa de apéndice contiene un único QR hacia este repositorio.
-- `Digital_Appendix.tex`: contenido original del apéndice, conservado como fuente LaTeX para consulta digital. Es un fragmento que usa el preámbulo de `main.tex` y las rutas de `Figures/`.
-- `Code/`: seis archivos de código MATLAB relacionados con la tesis.
-- `Figures/`: imágenes, gráficas y archivos de apoyo referenciados por la tesis y el apéndice.
-- `Bibliografia.bib`: bibliografía; `logo_ipn.png` y `logo_upiita.png`: logotipos usados por el documento.
+- main.tex: documento principal; el apéndice impreso dirige al apéndice digital mediante un único código QR al repositorio.
+- Apéndice/Digital_Appendix.tex: fuente LaTeX del contenido del apéndice digital.
+- Apéndice/Codigo/: seis programas MATLAB, agrupados por función.
+- Apéndice/Graficas_permitividad/: comparaciones de permitividad de phantoms y tejido ex vivo.
+- Apéndice/Validacion_volumetrica/: imágenes usadas para validar el cálculo volumétrico.
+- Apéndice/Histogramas_reconstruccion/: histogramas agrupados en Imagen_01 a Imagen_30.
+- Figures/: imágenes usadas por el cuerpo de la tesis.
+- Bibliografia.bib, logo_ipn.png y logo_upiita.png: bibliografía y logotipos del documento.
 
-Para compilar `main.tex`, use una distribución LaTeX que incluya el paquete `qrcode` y las dependencias declaradas en el preámbulo.
+Los archivos generados al compilar se guardan en LaTex_build/ y están excluidos de Git. Para compilar main.tex, use una distribución LaTeX que incluya qrcode y las dependencias declaradas en el preámbulo.
